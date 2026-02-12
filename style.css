@@ -1,0 +1,70 @@
+/* style.css - basado en el diseño de BIRT.eus */
+
+:root {
+    --azul-primario: #004b8d;   /* Azul corporativo */
+    --azul-claro: #0076c0;      /* Azul para enlaces y destaques */
+    --gris-fondo: #f4f4f4;      /* Fondo de secciones */
+    --texto-oscuro: #333333;    /* Color de fuente principal */
+    --blanco: #ffffff;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--texto-oscuro);
+    background-color: var(--blanco);
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: var(--azul-primario);
+    color: var(--blanco);
+    padding: 1rem 2rem;
+    border-bottom: 4px solid var(--azul-claro);
+}
+
+h1, h2, h3 {
+    color: var(--azul-primario);
+    font-weight: 600;
+}
+
+a {
+    color: var(--azul-claro);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--azul-primario);
+    text-decoration: underline;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+    padding: 20px;
+}
+
+button {
+    background-color: var(--azul-claro);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+button:hover {
+    background-color: var(--azul-primario);
+}
+
+footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 2rem;
+}
